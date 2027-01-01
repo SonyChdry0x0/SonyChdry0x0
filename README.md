@@ -92,7 +92,7 @@ Full-stack e-commerce application built with **React.js, Node.js, Express.js, Mo
 - REST API integration
 - Responsive UI
 
-### 🎬 [Movie & K-Drama Search System](YOUR_MOVIE_GITHUB_URL) |(https://github.com/SonyChdry0x0/movie_search)
+### 🎬 [Movie & K-Drama Search System](YOUR_MOVIE_GITHUB_URL)(https://github.com/SonyChdry0x0/movie_search)
 
 Movie and TV discovery application built with **Next.js, TypeScript, Tailwind CSS, and TMDB API**.
 
