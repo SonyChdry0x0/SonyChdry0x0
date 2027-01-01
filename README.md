@@ -78,7 +78,17 @@
 ---
 
 
+
 ## 🚀 Featured Projects
+
+### 🤖 [TrendMorph AI](YOUR_TRENDMORPH_GITHUB_URL) | [Live Demo](https://trendmorphai.rajeshpandey10.com.np)
+
+AI-powered final-year project built with **Next.js, React.js, and TypeScript**.
+
+- Integrated trending data from YouTube, Reddit, and X
+- Integrated Stable Diffusion XL through Hugging Face
+- AI-powered image generation
+- Responsive and interactive interface
 
 ### 🛍️ [E-Commerce Website](YOUR_ECOMMERCE_GITHUB_URL) | [Live Demo](https://e-commerce-one-rho-74.vercel.app)
 
@@ -92,6 +102,15 @@ Full-stack e-commerce application built with **React.js, Node.js, Express.js, Mo
 - REST API integration
 - Responsive UI
 
+### 📸 [Smart Face Attendance System](https://github.com/SonyChdry0x0/Smart-face-attendance-system)
+
+Face-recognition-based attendance system built with **Python, Django, OpenCV, HTML, CSS, JavaScript, and SQLite**.
+
+- Real-time face recognition
+- Automated attendance tracking
+- Attendance reporting
+- Reduced proxy attendance
+
 ### 🎬 [Movie & K-Drama Search System](https://github.com/SonyChdry0x0/movie_search)
 
 Movie and TV discovery application built with **Next.js, TypeScript, Tailwind CSS, and TMDB API**.
@@ -102,24 +121,6 @@ Movie and TV discovery application built with **Next.js, TypeScript, Tailwind CS
 - Persistent favorites
 - Responsive UI
 - Animated interactions
-
-### 🤖 [TrendMorph AI](YOUR_TRENDMORPH_GITHUB_URL) | [Live Demo](https://trendmorphai.rajeshpandey10.com.np)
-
-AI-powered final-year project built with **Next.js, React.js, and TypeScript**.
-
-- Integrated trending data from YouTube, Reddit, and X
-- Integrated Stable Diffusion XL through Hugging Face
-- AI-powered image generation
-- Responsive and interactive interface
-
-### 📸 [Smart Face Attendance System](https://github.com/SonyChdry0x0/Smart-face-attendance-system)
-
-Face-recognition-based attendance system built with **Python, Django, OpenCV, HTML, CSS, JavaScript, and SQLite**.
-
-- Real-time face recognition
-- Automated attendance tracking
-- Attendance reporting
-- Reduced proxy attendance
 
 ### 🎓 [Student Management System](https://github.com/SonyChdry0x0/student-management-system)
 
