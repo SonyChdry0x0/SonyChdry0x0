@@ -77,57 +77,58 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🛍️ E-Commerce Website
+### 🛍️ [E-Commerce Website](YOUR_ECOMMERCE_GITHUB_URL) | [Live Demo](YOUR_ECOMMERCE_DEMO_URL)
 
 Full-stack e-commerce application built with **React.js, Node.js, Express.js, MongoDB, Redux Toolkit, and JWT**.
 
-* Product search and filtering
-* Shopping cart management
-* JWT authentication
-* Admin dashboard
-* Product and user management
-* REST API integration
-* Responsive UI
+- Product search and filtering
+- Shopping cart management
+- JWT authentication
+- Admin dashboard
+- Product and user management
+- REST API integration
+- Responsive UI
 
-### 🎬 Movie & K-Drama Search System
+### 🎬 [Movie & K-Drama Search System](YOUR_MOVIE_GITHUB_URL) | [Live Demo](YOUR_MOVIE_DEMO_URL)
 
 Movie and TV discovery application built with **Next.js, TypeScript, Tailwind CSS, and TMDB API**.
 
-* Movie and TV search
-* Live search
-* Multi-category browsing
-* Persistent favorites
-* Responsive UI
-* Animated interactions
+- Movie and TV search
+- Live search
+- Multi-category browsing
+- Persistent favorites
+- Responsive UI
+- Animated interactions
 
-### 🤖 TrendMorph
+### 🤖 [TrendMorph AI](YOUR_TRENDMORPH_GITHUB_URL) | [Live Demo](YOUR_TRENDMORPH_DEMO_URL)
 
-AI-powered final-year project built with **React.js, Next.js, and TypeScript**.
+AI-powered final-year project built with **Next.js, React.js, and TypeScript**.
 
-* Integrated trending data from YouTube, Reddit, and X
-* Integrated Stable Diffusion XL through Hugging Face
-* AI-powered image generation
-* Responsive and interactive interface
+- Integrated trending data from YouTube, Reddit, and X
+- Integrated Stable Diffusion XL through Hugging Face
+- AI-powered image generation
+- Responsive and interactive interface
 
-### 📸 Smart Face Attendance System
+### 📸 [Smart Face Attendance System](YOUR_FACE_ATTENDANCE_GITHUB_URL)
 
 Face-recognition-based attendance system built with **Python, Django, OpenCV, HTML, CSS, JavaScript, and SQLite**.
 
-* Real-time face recognition
-* Automated attendance tracking
-* Attendance reporting
-* Reduced proxy attendance
+- Real-time face recognition
+- Automated attendance tracking
+- Attendance reporting
+- Reduced proxy attendance
 
-### 🎓 Student Management System
+### 🎓 [Student Management System](YOUR_STUDENT_MANAGEMENT_GITHUB_URL)
 
 Application for managing student information and records.
 
-* Student record management
-* Add, update, delete, and view student information
-* Database integration
-* User-friendly interface
+- Student record management
+- Add, update, delete, and view student information
+- Database integration
+- User-friendly interface
 
 ---
 
