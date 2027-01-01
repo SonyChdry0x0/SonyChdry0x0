@@ -80,7 +80,7 @@
 
 ## 🚀 Featured Projects
 
-### 🛍️ [E-Commerce Website](YOUR_ECOMMERCE_GITHUB_URL) | [Live Demo](YOUR_ECOMMERCE_DEMO_URL)
+### 🛍️ [E-Commerce Website](YOUR_ECOMMERCE_GITHUB_URL) | [Live Demo](https://e-commerce-one-rho-74.vercel.app)
 
 Full-stack e-commerce application built with **React.js, Node.js, Express.js, MongoDB, Redux Toolkit, and JWT**.
 
