@@ -92,7 +92,7 @@ Full-stack e-commerce application built with **React.js, Node.js, Express.js, Mo
 - REST API integration
 - Responsive UI
 
-### 🎬 [Movie & K-Drama Search System](YOUR_MOVIE_GITHUB_URL) | [Live Demo](YOUR_MOVIE_DEMO_URL)
+### 🎬 [Movie & K-Drama Search System](YOUR_MOVIE_GITHUB_URL) | [Live Demo](https://github.com/SonyChdry0x0/movie_search)
 
 Movie and TV discovery application built with **Next.js, TypeScript, Tailwind CSS, and TMDB API**.
 
@@ -103,7 +103,7 @@ Movie and TV discovery application built with **Next.js, TypeScript, Tailwind CS
 - Responsive UI
 - Animated interactions
 
-### 🤖 [TrendMorph AI](YOUR_TRENDMORPH_GITHUB_URL) | [Live Demo](YOUR_TRENDMORPH_DEMO_URL)
+### 🤖 [TrendMorph AI](YOUR_TRENDMORPH_GITHUB_URL) | [Live Demo](https://trendmorphai.rajeshpandey10.com.np)
 
 AI-powered final-year project built with **Next.js, React.js, and TypeScript**.
 
@@ -112,7 +112,7 @@ AI-powered final-year project built with **Next.js, React.js, and TypeScript**.
 - AI-powered image generation
 - Responsive and interactive interface
 
-### 📸 [Smart Face Attendance System](YOUR_FACE_ATTENDANCE_GITHUB_URL)
+### 📸 [Smart Face Attendance System](https://github.com/SonyChdry0x0/Smart-face-attendance-system)
 
 Face-recognition-based attendance system built with **Python, Django, OpenCV, HTML, CSS, JavaScript, and SQLite**.
 
@@ -121,7 +121,7 @@ Face-recognition-based attendance system built with **Python, Django, OpenCV, HT
 - Attendance reporting
 - Reduced proxy attendance
 
-### 🎓 [Student Management System](YOUR_STUDENT_MANAGEMENT_GITHUB_URL)
+### 🎓 [Student Management System](https://github.com/SonyChdry0x0/student-management-system)
 
 Application for managing student information and records.
 
